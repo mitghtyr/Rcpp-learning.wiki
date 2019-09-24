@@ -15,7 +15,9 @@ in `Rcpp`, the vetor for characters is `CharacterVector`, can be used:
 
 `CharacterVector character = {"B","D"};`
 
-# 3.check for equation for Chinese characters in Rcpp[actually that's pure C++ language....what can Rcpp help in dealing with characters? I just wonder, since I have spared several hours on attempting to find a corresponding solution in Rcpp, but finally failed to do so, what a pity.] 
+# 3.check for equation for Chinese characters in Rcpp
+
+***[actually that's pure C++ language....what can Rcpp help in dealing with characters? I just wonder, since I have spared several hours on attempting to find a corresponding solution in Rcpp, but finally failed to do so, what a pity.] ***
 
 ```{Rcpp}
 #include <RcppArmadillo.h>
